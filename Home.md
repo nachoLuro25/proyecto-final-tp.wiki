@@ -36,46 +36,56 @@ El juego se basa en un entorno cerrado donde los jugadores controlan motos de lu
 ![Captura de pantalla 2025-06-02 143005](https://github.com/user-attachments/assets/be3910c4-453a-4107-9326-ad1683a71561)
 
 ### 2.2 Vista y Aspecto Gráfico
-- Vista cenital (top-down).
-- Gráficos 2D con colores brillantes y fondo oscuro.
-- Estética de “ciberespacio retro”.
+El juego tendrá una vista cenital (top-down). Los elementos estarán representados en gráficos 2D, con énfasis en los colores brillantes y contrastantes de las motos y sus rastros.
+El fondo del mapa será oscuro o negro, y cada jugador tendrá un color distintivo (por ejemplo, azul, rojo, verde o amarillo). La estética general del juego buscará transmitir una sensación de “ciberespacio retro”.
+
+![tron 2](https://github.com/user-attachments/assets/63509678-7965-4ddb-b1fc-831939659d1b)
 
 ### 2.3 Controles del Juego
-- Movimiento: W, A, S, D o flechas del teclado.
+- Movimiento: W, A, S, D o flechas del teclado ← ↑ → ↓. Cada uno utiliza: W/↑ para ir hacia arriba, A/← para ir hacia la izquierda, S/↓ para ir hacia abajo y D/→ para ir hacia la derecha.
 - Iniciar partida / confirmar: Enter.
-- Salir / volver al menú: Esc.
+- Salir / ir atrás / volver al menú: Esc.
 - Activar habilidad especial: C.
 
 ### 2.4 Interfaz de Menús / HUD
-- Menú principal: Jugar, Configuración, Salir.
-- Menú de espera: conexión con otro jugador.
-- Menú de elección de personajes.
-- Menú de fin de partida.
-- HUD: color del jugador, jugadores vivos, habilidad especial activa.
+#### Menú principal: 
+- Botón Jugar: para comenzar a jugar.  
+- Botón Configuración: para configuraciones del juego como volumen o brillo.
+- Salir: para cerrar el juego.
+#### Menú de espera: 
+- Esperando la conexión con otro jugador.
+#### Menú de elección de personajes:
+- Cada jugador selecciona su personaje.
+#### Menú de fin de partida:
+- Aparece la opción de jugar de nuevo o salir del juego.
+#### HUD: 
+- Color del jugador, jugadores vivos, habilidad especial activa.
 
 ### 2.5 Mecánicas de Juego
-- Movimiento continuo de la moto.
-- Habilidad especial (una por partida).
-- Rastro de luz permanente.
-- Colisión = eliminación.
-- El último en pie gana.
+- Movimiento continuo: La moto avanza automáticamente en la dirección actual.
+- Habilidad especial: Cada color de moto tendrá una habilidad que podrá activar en cualquier momento una sola vez por partida
+- Rastro de luz permanente: Cada moto deja una estela que permanece en el campo de juego.
+- Colisión/eliminación: Si una moto choca contra una estela o un límite del mapa, queda eliminada.
+- Victoria: El jugador que queda en pie gana la ronda.
 
 ### 2.6 Reglas y Objetivos
-- Evitar colisiones.
-- Usar el rastro como arma.
-- Sobrevivir más tiempo que el oponente.
+- Evitar colisiones: El principal objetivo es evitar chocar con cualquier obstáculo.
+- Eliminar a un oponente: Usar el propio rastro de luz como arma para encerrar al rival.
+- Sobrevivir: Ser el último jugador en pie para ganar la partida.
 
 ### 2.7 Diseño de Mapas
-- Un mapa cerrado básico.
-- Posibles variaciones: obstáculos, zonas estrechas, mapas grandes.
+- Un mapa principal cerrado (rectángulo o cuadrado) para batallas.
+- Opcionalmente: mapas con obstáculos, zonas estrechas, o mapas más amplios.
 
 ### 2.8 Personajes y Elementos del Juego
 
-**Personajes (con habilidad única por partida):**
-- Azul: velocidad extra temporal.
-- Amarillo: invisibilidad temporal.
-- Rojo: explosión que borra estelas.
-- Verde: invierte controles del rival.
+**Personajes:**
+Habrá un total de 4 personajes distintos que se distinguen por su color y habilidad especial la cual podrán utilizar una vez sola por partida.
+
+- Azul: Su habilidad le permitirá moverse a una velocidad superior por un límite de tiempo determinado, ideal para poner en apuros a tu rival.
+- Amarillo: Podrá volverse invisible por un breve periodo, ideal para escapar en un lugar lleno de estelas.
+- Rojo: Al activar su habilidad genera una poderosa explosión que destruye cualquier tipo de estela, útil para abrir caminos.
+- Verde: Al activar su habilidad desata una ola de confusión que invierte los controles del oponente por un breve periodo.
 
 **Elementos:**
 - Mapa cerrado.
@@ -85,16 +95,16 @@ El juego se basa en un entorno cerrado donde los jugadores controlan motos de lu
 
 ## 3. MULTIJUGADOR
 
-**Objetivo:** Implementación de partidas en red entre jugadores desde distintas computadoras por red local.
+**Descripción:** El objetivo principal del proyecto será la implementación del modo multijugador en red. Los jugadores podrán conectarse desde distintas computadoras, a través de una red local.
 
-**Modo de juego principal:**  
-- 1v1 Online en tiempo real.
+**Modo de juego:**  
+- 1v1 Online: Dos jugadores se enfrentan en tiempo real.
 
 ---
 
 ## 4. APORTES
-
-- Juego en línea multijugador.
-- Sincronización entre clientes.
-- Implementación práctica de redes (TCP y/o UDP).
-- Aplicación del framework LibGDX para gráficos y lógica de juego.
+**Este proyecto destaca principalmente por su implementación de juego en línea multijugador. Aunque basado en una mecánica simple y conocida, el desafío estará en lograr una experiencia fluida y estable entre distintos jugadores conectados por red.**
+- Implementación de redes en tiempo real.
+- Sincronización de estados entre clientes.
+- Aprendizaje práctico de protocolos TCP y/o UDP.
+- Aplicación de LibGDX para desarrollo gráfico y de lógica de juego.
