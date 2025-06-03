@@ -33,7 +33,7 @@ El enfoque principal del proyecto será implementar la opción de multijugador e
 ### 2.1 Concepto y Trama del Juego
 El juego se basa en un entorno cerrado donde los jugadores controlan motos de luz. El objetivo es sobrevivir más tiempo que el oponente evitando colisiones con muros, bordes del mapa y rastros de luz. Se enfoca en reflejos, estrategia de movimiento y precisión.
 
-![Figura 1 - Imagen del juego TRON](TRON.png)
+![Figura 1 - Imagen del juego TRON](images/TRON.png)
 
 ### 2.2 Vista y Aspecto Gráfico
 - Vista cenital (top-down).
