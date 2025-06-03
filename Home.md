@@ -33,7 +33,7 @@ El enfoque principal del proyecto será implementar la opción de multijugador e
 ### 2.1 Concepto y Trama del Juego
 El juego se basa en un entorno cerrado donde los jugadores controlan motos de luz. El objetivo es sobrevivir más tiempo que el oponente evitando colisiones con muros, bordes del mapa y rastros de luz. Se enfoca en reflejos, estrategia de movimiento y precisión.
 
-![TRON](https://github.com/user-attachments/assets/77c0e29b-4820-4f0f-8b5c-c3cae7ca8d76)
+![Captura de pantalla 2025-06-02 143005](https://github.com/user-attachments/assets/be3910c4-453a-4107-9326-ad1683a71561)
 
 ### 2.2 Vista y Aspecto Gráfico
 - Vista cenital (top-down).
